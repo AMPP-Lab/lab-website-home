@@ -13,4 +13,8 @@ The AMPP Lab is committed to fostering an intellectually stimulating and support
 
 <h3>Research Assistants</h3>
 
+Dr. Chmielewski will **not** be accepting new graduate students for Fall 2027. 
+
+<h3>Research Assistants</h3>
+
 If you'd like to join the AMPP Lab, complete the <a href="https://smu.az1.qualtrics.com/jfe/form/SV_abBjsZdOSJouuma"> online application </a>. Accepted RAs can enroll in PSYC 3099 (0 credits), 3299 (2 credits), or 3399 (3 credits). 
